@@ -1,0 +1,17 @@
+{
+ "name": "edge_tinyvit",
+ "group": "EDGE",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight probe",
+ "metric": "top-1 accuracy (36 classes)",
+ "value": 0.933,
+ "chance": 0.567,
+ "first10_loss": 2.47422,
+ "last10_loss": 0.13824,
+ "gpu_h": 0.012,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 08:54",
+ "notes": "TinyViT-5M (Wu et al. 2022), distilled on ImageNet-22k; tiny_vit_5m_224.dist_in22k_ft_in1k, 5.1 M parameters; ImageNet weights; 1000 steps x 64 crops at 224 px; linear probe on the frozen ImageNet features 0.8339; 26716 / 6699 crops; seed 777"
+}
